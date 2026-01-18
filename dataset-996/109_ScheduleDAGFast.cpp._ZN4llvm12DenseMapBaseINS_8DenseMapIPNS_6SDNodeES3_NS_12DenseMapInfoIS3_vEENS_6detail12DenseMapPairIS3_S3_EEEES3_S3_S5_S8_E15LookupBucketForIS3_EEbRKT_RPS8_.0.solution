@@ -1,0 +1,17 @@
+GR64 -> 10
+GR64_with_sub_8bit -> 9
+GR32 -> 10
+GR64 -> 2
+GR64 -> 1
+GR64 -> 5
+GR32 -> 1
+GR64_NOSP -> 1
+GR64_with_sub_8bit -> 6
+GR64_NOSP -> 5
+GR64 -> 5
+GR32 -> 4
+GR64_with_sub_8bit -> 3
+GR64_with_sub_8bit -> 2
+GR64_with_sub_8bit -> 1
+Total cost: 1.000000e+00
+Execution time: 2.578000e+00

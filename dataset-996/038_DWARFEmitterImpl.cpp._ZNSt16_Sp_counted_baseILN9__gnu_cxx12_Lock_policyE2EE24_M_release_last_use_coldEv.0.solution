@@ -1,0 +1,8 @@
+GR64 -> 1
+GR64 -> 1
+GR64 -> 1
+GR32 -> 2
+GR64_TC -> 1
+GR64_NOSP -> 1
+Total cost: 2.000000e+00
+Execution time: 3.470000e-01

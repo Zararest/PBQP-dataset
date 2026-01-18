@@ -1,0 +1,17 @@
+GR64 -> 1
+GR64 -> 2
+GR32 -> 2
+GR64 -> 1
+GR32 -> 2
+GR32 -> 1
+GR8 -> 3
+GR8 -> 5
+GR8 -> 3
+GR8 -> 3
+GR64 -> 3
+GR32 -> 1
+GR32 -> 2
+GR32 -> 2
+GR8 -> 1
+Total cost: 5.000000e+00
+Execution time: 1.578000e+00

@@ -1,0 +1,10 @@
+VR128 -> 2
+GR32 -> 4
+GR32 -> 2
+FR32 -> 1
+GR32 -> 3
+GR32 -> 2
+GR32 -> 3
+GR64_NOSP -> 1
+Total cost: 0.000000e+00
+Execution time: 1.165000e+00
